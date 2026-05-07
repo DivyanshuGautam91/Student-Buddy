@@ -1,7 +1,7 @@
 # 🎓 Student Buddy — AI DSA Mentor
 
 <div align="center">
-  <img src="icon.png" alt="Student Buddy Logo" width="110" />
+  <img src="./icon.png" alt="Student Buddy Logo" width="110" />
 
   <h2>Learn DSA by Thinking, Not by Copy-Pasting</h2>
 
